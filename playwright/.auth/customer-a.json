@@ -1,0 +1,49 @@
+{
+  "cookies": [
+    {
+      "name": "GAESA",
+      "value": "Cr4BMDBlOGE0MDhiZGE4MmMxMTAzNjkzYmJjN2FmZmFmODQxYjJiMzJhNzg0N2U1NWU3OTI2YWQ5OTdkMGFiZDMzZWEyMDc2YjZiMTQ1Zjk0MzUwZWU0YmRmYmZkZWIyNTk4ZjgzZGYxZjhiM2I5ZGU5ZGJkNGI4YTg0MzQ5NTUxN2NjNDhkNzk3ZGFhNDExZDQxMWM4YzRmZjc5YTllYmE2OTMyZDkzYTIzNGUwMmVhOWI1OWJhZGQ0ZjQ4NTdiYRDB7Z2RozQ",
+      "domain": "finflowloans.ai.studio",
+      "path": "/",
+      "expires": 1798729776.844321,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "finflow_test_secret",
+      "value": "qa",
+      "domain": "finflowloans.ai.studio",
+      "path": "/",
+      "expires": 1798729781.105253,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "finflow_test_email",
+      "value": "hawannaparth96%40gmail.com",
+      "domain": "finflowloans.ai.studio",
+      "path": "/",
+      "expires": 1798729781.108019,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://finflowloans.ai.studio",
+      "localStorage": [
+        {
+          "name": "finflow_test_email",
+          "value": "hawannaparth96@gmail.com"
+        },
+        {
+          "name": "finflow_test_secret",
+          "value": "qa"
+        }
+      ]
+    }
+  ]
+}
